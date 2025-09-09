@@ -1,0 +1,41 @@
+# CSV files - data and results
+*.csv
+
+# HAR files - may contain sensitive data
+*.har
+
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Browser data
+playwright-report/
+test-results/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

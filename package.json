@@ -1,0 +1,38 @@
+{
+  "name": "song-price-checker",
+  "version": "1.0.0",
+  "description": "High-performance tool for checking song prices across Bandcamp and Amazon platforms",
+  "main": "price-check.js",
+  "type": "module",
+  "scripts": {
+    "start": "node price-check.js",
+    "test": "node price-check.js --csv=test_5_tracks.csv --both"
+  },
+  "keywords": [
+    "music",
+    "pricing",
+    "bandcamp",
+    "amazon",
+    "web-scraping",
+    "playwright",
+    "csv-processing"
+  ],
+  "author": "Keith",
+  "license": "MIT",
+  "dependencies": {
+    "csv-parser": "^3.0.0",
+    "csv-writer": "^1.6.0",
+    "playwright": "^1.40.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/keithsharp/song-price-checker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/keithsharp/song-price-checker/issues"
+  },
+  "homepage": "https://github.com/keithsharp/song-price-checker#readme"
+}
